@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Team login | Chazlance Moore for Undergraduate Student Government</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="accountability.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">Chazlance Moore<small>for College Council 2030, Undergraduate Student Government</small></a>
+  <a class="nav-cta" href="tracker.html">View the public tracker</a>
+</header>
+
+<main class="admin">
+  <h1>Team login</h1>
+  <p class="lead" id="intro">Sign in to update the tracker and publish reports, legislation, and articles.</p>
+  <p class="state" id="config-warning" hidden>Firebase isn't connected yet. Add your project values to js/firebase-config.js (see SETUP.md).</p>
+
+  <!-- Sign in -->
+  <section id="auth-panel" hidden>
+    <div class="actions" style="margin-bottom:20px">
+      <button class="btn" type="button" id="btn-google">Continue with Google</button>
+    </div>
+    <p class="hint" style="margin-bottom:20px">Or use an email and password:</p>
+    <form id="auth-form" aria-label="Sign in">
+      <div class="field"><label for="a-email">Email</label><input id="a-email" type="email" autocomplete="username" required></div>
+      <div class="field"><label for="a-pass">Password</label><input id="a-pass" type="password" autocomplete="current-password" minlength="8" required></div>
+      <div class="actions">
+        <button class="btn" type="submit" id="btn-signin">Sign in</button>
+        <button class="btn btn-quiet" type="button" id="btn-create">Create account</button>
+        <button class="linkbtn" type="button" id="btn-reset">Forgot password</button>
+      </div>
+      <p class="msg" id="auth-msg" role="status"></p>
+      <p class="hint">New teammates: sign in with Google, or create an account with your email and verify it, then ask Chaz to add you to the team.</p>
+    </form>
+  </section>
+
+  <!-- Needs email verification -->
+  <section id="verify-panel" hidden>
+    <h2>Verify your email</h2>
+    <p class="lead">We sent a verification link to <strong id="verify-email"></strong>. Open it, then come back and press the button.</p>
+    <div class="actions">
+      <button class="btn" type="button" id="btn-verified">I've verified</button>
+      <button class="btn btn-quiet" type="button" id="btn-resend">Send the link again</button>
+      <button class="linkbtn" type="button" data-signout>Sign out</button>
+    </div>
+    <p class="msg" id="verify-msg" role="status"></p>
+  </section>
+
+  <!-- Signed in, not on the team -->
+  <section id="noaccess-panel" hidden>
+    <h2>You're signed in, but not on the team yet</h2>
+    <p class="lead"><strong id="noaccess-email"></strong> doesn't have editing access. Ask Chaz to add this email, then sign out and back in.</p>
+    <button class="btn btn-quiet" type="button" data-signout>Sign out</button>
+  </section>
+
+  <!-- Dashboard -->
+  <section id="dash" hidden>
+    <div class="whoami">
+      <span>Signed in as <strong id="who"></strong> <span class="badge s-in-progress" id="role"></span></span>
+      <button class="linkbtn" type="button" data-signout>Sign out</button>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="chip" type="button" role="tab" data-tab="tracker" aria-pressed="true">Tracker</button>
+      <button class="chip" type="button" role="tab" data-tab="posts" aria-pressed="false">Posts</button>
+      <button class="chip" type="button" role="tab" data-tab="team" aria-pressed="false" id="tab-team-btn" hidden>Team</button>
+    </div>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+
+    <!-- TRACKER -->
+    <div id="tab-tracker">
+      <h2 id="t-form-title">Add or update a commitment</h2>
+      <form id="t-form">
+        <input type="hidden" id="t-id">
+        <div class="field"><label for="t-title">Commitment</label><input id="t-title" required maxlength="140"></div>
+        <div class="row">
+          <div class="field"><label for="t-pillar">Priority</label>
+            <select id="t-pillar"><option>Community</option><option>Access</option><option>Transparency</option><option>Accountability</option></select></div>
+          <div class="field"><label for="t-status">Status</label>
+            <select id="t-status">
+              <option value="not-started">Not started</option><option value="in-progress">In progress</option>
+              <option value="done">Done</option><option value="blocked">Blocked</option><option value="dropped">Dropped</option>
+            </select></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="t-progress">Progress (0 to 100)</label><input id="t-progress" type="number" min="0" max="100" value="0">
+            <span class="hint">Marking it Done sets this to 100.</span></div>
+          <div class="field"><label for="t-target">Target</label><input id="t-target" placeholder="Spring Quarter" maxlength="60"></div>
+        </div>
+        <div class="field"><label for="t-detail">What it is</label><textarea id="t-detail" maxlength="600"></textarea></div>
+        <div class="field"><label for="t-note">Latest note (shown publicly)</label><textarea id="t-note" maxlength="600" placeholder="Met with Housing on Dec 4; they asked for survey data."></textarea></div>
+        <div class="actions">
+          <button class="btn" type="submit">Save commitment</button>
+          <button class="btn btn-quiet" type="button" id="t-cancel" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <h2>Current commitments</h2>
+      <div class="actions" id="seed-row" hidden>
+        <p class="lead" style="margin:0">The tracker is empty.</p>
+        <button class="btn btn-quiet" type="button" id="btn-seed">Add the 13 commitments from my platform</button>
+      </div>
+      <div class="admin-list" id="t-list"></div>
+    </div>
+
+    <!-- POSTS -->
+    <div id="tab-posts" hidden>
+      <h2 id="p-form-title">Write a post</h2>
+      <form id="p-form">
+        <input type="hidden" id="p-id">
+        <div class="row">
+          <div class="field"><label for="p-type">Type</label>
+            <select id="p-type">
+              <option value="update">Update</option><option value="report">Quarterly report</option>
+              <option value="legislation">Legislation and policy</option><option value="article">Article</option>
+            </select></div>
+          <div class="field"><label for="p-date">Date</label><input id="p-date" type="date" required></div>
+        </div>
+        <div class="field"><label for="p-title">Title</label><input id="p-title" required maxlength="160"></div>
+        <div class="field"><label for="p-summary">Short summary (shown in lists)</label><textarea id="p-summary" style="min-height:70px" maxlength="400"></textarea></div>
+        <div class="row">
+          <div class="field" id="f-quarter" hidden><label for="p-quarter">Quarter</label><input id="p-quarter" placeholder="Autumn Quarter 2026" maxlength="60"></div>
+          <div class="field" id="f-status" hidden><label for="p-status">Where it stands</label>
+            <select id="p-status"><option value="drafting">Drafting</option><option value="introduced">Introduced</option>
+              <option value="passed">Passed</option><option value="failed">Failed</option><option value="withdrawn">Withdrawn</option></select></div>
+          <div class="field"><label for="p-author">Byline</label><input id="p-author" value="Chazlance Moore" maxlength="80"></div>
+        </div>
+        <div class="field"><label for="p-link">Link (optional: full text, video, or document)</label><input id="p-link" type="url" placeholder="https://"></div>
+        <div class="field"><label for="p-body">Body</label><textarea id="p-body" style="min-height:260px"></textarea>
+          <span class="hint">Separate paragraphs with a blank line. Start a line with ## for a subheading. Web links become clickable.</span></div>
+        <div class="field"><label><input type="checkbox" id="p-published" style="width:auto"> Published (visible to everyone)</label></div>
+        <div class="actions">
+          <button class="btn" type="submit">Save post</button>
+          <button class="btn btn-quiet" type="button" id="p-cancel" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <h2>All posts</h2>
+      <div class="admin-list" id="p-list"></div>
+    </div>
+
+    <!-- TEAM (master only) -->
+    <div id="tab-team" hidden>
+      <h2>Add a teammate</h2>
+      <p class="lead">Teammates can update the tracker and publish posts. They still need to create an account and verify their email themselves.</p>
+      <form id="e-form">
+        <div class="field"><label for="e-email">Their email</label><input id="e-email" type="email" required></div>
+        <div class="field"><label for="e-name">Name (so you remember who it is)</label><input id="e-name" maxlength="80"></div>
+        <div class="actions"><button class="btn" type="submit">Add teammate</button></div>
+      </form>
+      <h2>Current team</h2>
+      <div class="admin-list" id="e-list"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Built by Moore4USG Campaign. This campaign is not affiliated with or endorsed by the University of Chicago.</p>
+  <p><a href="mailto:moorecj@uchicago.edu">moorecj@uchicago.edu</a></p>
+</footer>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>
