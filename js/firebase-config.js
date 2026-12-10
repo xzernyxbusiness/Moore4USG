@@ -9,7 +9,6 @@ export const firebaseConfig = {
   storageBucket: "moore4usg-87f0e.firebasestorage.app",
   messagingSenderId: "424221878390",
   appId: "1:424221878390:web:33bcd3d5ed6c16fffc9757",
-  measurementId: "G-SG07RZCKRF"
 };
 
 // The master account. Must match the email in firestore.rules.
