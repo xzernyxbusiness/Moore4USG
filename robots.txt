@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /usg/admin/
+Sitemap: https://chazlance.com/sitemap.xml
