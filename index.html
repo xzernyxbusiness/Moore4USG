@@ -1,231 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chazlance Moore for Undergraduate Student Government</title>
+<title>Chazlance Moore | Institutional accountability, human rights, and the law</title>
+<meta name="description" content="Portfolio of Chazlance Moore, University of Chicago, Political Science and Economics. Human rights work at the United Nations, court reform in Chicago, and student government.">
+<meta name="theme-color" content="#3A0A16">
+<meta name="color-scheme" content="dark">
+
+<meta property="og:title" content="Chazlance Moore | Institutional accountability, human rights, and the law">
+<meta property="og:description" content="Portfolio of Chazlance Moore, University of Chicago, Political Science and Economics. Human rights work at the United Nations, court reform in Chicago, and student government.">
+<meta property="og:image" content="https://chazlance.com/images/portfolio-photo.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="/images/favicon.png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="accountability.css">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Public+Sans:wght@300..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+<script>try{if(sessionStorage.getItem("curtain"))document.documentElement.classList.add("curtain-in")}catch(e){}</script>
 </head>
-
-<header class="nav">
-  <a class="brand" href="index.html">Chazlance Moore<small>for College Council 2030, Undergraduate Student Government</small></a>
-  <nav aria-label="Main">
-  <ul>
-    <li><a href="story.html">My story</a></li>
-    <li><a href="platform.html">Platform</a></li>
-    <li><a href="tracker.html">Tracker</a></li>
-    <li><a href="updates.html">Reports and updates</a></li>
-    <li><a href="legislation.html">Legislation</a></li>
-    <li><a href="articles.html">Articles</a></li>
-    <li><a href="index.html#voice">Ask or advocate</a></li>
-  </ul>
-</nav>
-  <a class="nav-cta" href="#join">Join the team</a>
-</header>
-
-<section class="hero" id="about">
-  <h1>
-    <span>The USG</span>
-    <span>Councilman</span>
-    <span class="alt">that works</span>
-    <span class="alt">for all of us.</span>
-  </h1>
-  <div class="photo">
-    <div class="photo-placeholder" role="img" aria-label="Photo of the candidate goes here">Your photo here</div>
-    <img src="images/54242407471_f58d51949d_o-removebg-preview.png" alt="Chazlance Moore, candidate for USG College Council 2030"
-         onload="this.parentElement.querySelector('.photo-placeholder').style.display='none'"
-         onerror="this.style.display='none'">
-  </div>
-</section>
-
-<div class="strip">
-  <span class="label">Voted<br>#Moore4USG</span>
-  <a href="#join">Get updates</a>
-  <a href="#join">Get involved</a>
-  <a href="#voice">Ask a question</a>
-  <a href="platform.html">Read the platform</a>
-</div>
-
-<section class="signup" id="join">
-  <div class="copy">
-    <blockquote>
-      I'm running on the platform of improving community, access, and transparency. I want to be your voice to make campus life better for all of us.
-    </blockquote>
-    <h2>Help shape this campaign. Join the team and tell me what to fix first.</h2>
-
-    <form id="signup-form" aria-label="Join the campaign">
-      <input type="hidden" name="_subject" value="New Moore4USG team signup">
-      <input type="hidden" name="source" value="Join the team form">
-      <div class="field">
-        <label for="email">UChicago email*</label>
-        <input id="email" name="email" type="email" placeholder="cnetid@uchicago.edu" required>
-      </div>
-      <div class="field">
-        <label for="year">Year*</label>
-        <select id="year" name="year" required>
-          <option value="">Select</option>
-          <option>First-year</option>
-          <option>Second-year</option>
-          <option>Third-year</option>
-          <option>Fourth-year</option>
-        </select>
-      </div>
-      <div class="submit-row">
-        <div class="field">
-          <label for="phone">Mobile (optional, for election-day reminders)</label>
-          <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555">
+<body data-section="home" data-nav="home" data-page="home">
+<header class="top" id="topbar"></header>
+  <main>
+  <section class="hero" id="top-hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 class="name"><span><b>Chazlance</b></span><span><b>Moore</b></span></h1>
+        <p class="sub">Political Science and Economics, University of Chicago</p>
+        <p class="lead">I work to hold institutions accountable, protect human rights, and uphold the law, in courts, in campus governance, and before the United Nations.</p>
+        <ul class="sr" aria-label="Main focuses"><li>Institutional Accountability</li><li>Protecting Human Rights</li><li>Upholding the Law</li></ul>
+        <div class="cta">
+          <a class="btn rose" href="/usg/">Student Government</a>
+          <a class="btn outl" href="#projects">View projects</a>
+          <a class="btn outl" href="/reading-room/">Reading room</a>
         </div>
-        <button class="join" type="submit">I'm in</button>
+        <div class="code" aria-hidden="true"><div class="code-h"><span>profile.ts</span><em>TypeScript</em></div><pre id="codePre"></pre></div>
       </div>
-      <p id="signup-error" role="alert">That didn't go through. Check your connection and try again, or email moorecj@uchicago.edu.</p>
-      <p class="fine">By submitting, you agree to get campaign emails and, if you add a number, a few texts. Reply STOP to unsubscribe at any time.</p>
-    </form>
-    <p id="thanks" role="status">Thanks. You're on the list.</p>
-  </div>
-  <div class="stage">
-    <span aria-hidden="true">Event photo or banner</span>
-    <img src="images/Image2.jpeg" alt="Chaz talking with his peers"
-         onload="this.parentElement.querySelector('span').style.display='none'"
-         onerror="this.style.display='none'">
-  </div>
-</section>
-
-<section class="pillars" id="platform">
-  <h2>Three priorities, each with a plan.</h2>
-  <p class="sub">Every proposal states what Student Government can do directly, who I'll work with, and how you'll know I delivered.</p>
-  <div class="pillar-list">
-    <article class="pillar">
-      <h3>Community</h3>
-      <div>
-        <p>Community life at UChicago is crucial to our experience as college students. Some areas of community still need to be improved.</p>
-        <ul>
-          <li>Improve &amp; Expand Third Spaces</li>
-          <li>Increase 2 UChicago Dorm Guest limit to 4</li>
-          <li>Done by: Spring Quarter</li>
-        </ul>
-        <a class="text-link" href="platform.html#community">Read the full Community plan</a>
-      </div>
-    </article>
-    <article class="pillar">
-      <h3>Access</h3>
-      <div>
-        <p>On many fronts, students face issues with access to basic necessities. Let's work to make campus more accessible.</p>
-        <ul>
-          <li>Introduce more robust and accessible financial assistance programs for printing and laundry.</li>
-          <li>Extend maroon dollars to be used for laundry and printing.</li>
-          <li>Include menstrual products in dorm restrooms as a part of wellness needs.</li>
-          <li>Done by: Spring Quarter</li>
-        </ul>
-        <a class="text-link" href="platform.html#access">Read the full Access plan</a>
-      </div>
-    </article>
-    <article class="pillar">
-      <h3>Transparency</h3>
-      <div>
-        <p>Where does tuition money go? How is USG &amp; the University spending their money?</p>
-        <ul>
-          <li>Introduce more in-depth online tuition breakdown</li>
-          <li>Provide receipts for Student Government Finance Committee purchases</li>
-          <li>Done by: Spring Quarter</li>
-        </ul>
-        <a class="text-link" href="platform.html#transparency">Read the full Transparency plan</a>
-      </div>
-    </article>
-  </div>
-  <p class="more"><a class="btn" href="platform.html">Read the full platform</a></p>
-</section>
-
-<section class="voice" id="voice">
-  <div class="intro">
-    <h2>Ask me anything. Push me on what matters.</h2>
-    <p>Send me a question, an idea, or a concern. I'll read every message. Questions get a public answer on this site, and ideas and concerns shape the platform.</p>
-    <p>If you leave your email, I'll write back personally within 10 hours guaranteed.</p>
-  </div>
-  <div class="ms-form">
-    <iframe title="Ask a question, share an idea, or get in touch"
-            src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=kiywgyZf7UieW2wvykao5kWGxSGKIM1Am97bpQHBFktUNVlQMVBWRDdQQjJHMjdXVlk3MlI5QldGQy4u&embed=true"
-            loading="lazy" allowfullscreen></iframe>
-    <p class="fallback">Form not loading? <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=kiywgyZf7UieW2wvykao5kWGxSGKIM1Am97bpQHBFktUNVlQMVBWRDdQQjJHMjdXVlk3MlI5QldGQy4u" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
-  </div>
-</section>
-
-<section class="accountability" id="accountability">
-  <div class="inner">
-    <h2>How you'll hold me accountable.</h2>
-    <div class="steps">
-      <div><h3>First 60 days</h3><p>A progress tracker and a video breaking down progress. <a href="tracker.html">See the tracker</a>.</p></div>
-      <div><h3>Every quarter</h3><p>A public report. <a href="updates.html">Read the reports</a>.</p></div>
-      <div><h3>End of term</h3><p>What got done, what didn't, and why.</p></div>
+      <figure class="photo" id="photo"><div class="frame"><img src="/images/portfolio-photo.jpg" alt="Chazlance Moore speaking at a podium in a dark suit and tie, in front of a plum-colored curtain"></div></figure>
     </div>
-    <div class="live" id="home-live" hidden>
-      <div id="home-tracker"></div>
-      <div id="home-latest"></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section class="letter-section" id="letter">
-  <div class="inner">
-    <h2>A letter to my classmates.</h2>
-    <p class="sub">I wrote this for you. Read it here, or open it full size.</p>
-    <figure class="letter">
-      <div class="letter-placeholder"> The letter didn't load; please review it as text below.<br>(images/letter.pdf)</div>
-      <a href="images/letter.pdf" target="_blank" rel="noopener" aria-label="Open the letter full size in a new tab">
-        <img src="images/letter.pdf"
-             alt="Letter from Chazlance Moore to the class. The full text is available in the section below the image."
-             loading="lazy"
-             onload="this.closest('figure').querySelector('.letter-placeholder').style.display='none'"
-             onerror="this.style.display='none'">
-      </a>
-    </figure>
-    <details class="transcript">
-      <summary>Read the letter as text</summary>
-      <div>
-        <p>Dear Class of 2030,</p><p>My name is Chazlance Moore, but most people call me Chaz. I’m from Columbus, Ohio, and I’m running for College Council because I believe that your voice can create unimaginable change. I want to serve as your connection between peers and administration. I want to be the friend you have who always lends a hand, the friend who always has your back. I want to be the friend you feel comfortable calling in the middle of the night. The friend you can complain to. The friend who listens. Most importantly, I want to use everything in my power to hear your concerns and create meaningful change to address them. I want to be your voice in USG.</p><p>It has been my greatest pleasure to meet so many of you already! From meeting you at the first admitted students day in Chicago in February, to Open House in April, to creating one of the first UChicago ‘30 group chats on Instagram, to Career Exploration Week in New York City, to Chicago Urban Explorers, you all have been such welcoming and inspiring people that I am more than proud to call both friend and peer. If I have not met you yet, please reach out! I would love to grab lunch sometime! Living on campus with you all these past few weeks has been an incredible journey that I cannot wait to keep experiencing for the next 4 years! Listening to your voices and concerns that arise on campus, as well as my own experiences talking with older students and faculty, have culminated in my campaign that I hope you are willing to engage with.</p><p>To put it simply, my campaign is built upon three pillars: Community, Access, and Transparency.</p><p>Community. The memories we will remember most from our college experience are grounded in where we gather and who we interact with. To ensure that the community is protected and enriched, I will be working to improve and expand third spaces and raise dorm guest limits from 2 to 4.</p><p>Access. Printing, laundry, and basic wellness supplies should not cause any student stress. As economists, it’s also important to understand the implications of making everything free. To make printing and laundry more accessible, I will work to implement a more robust financial aid program that helps students in need and builds systems already in place. This includes expanding and removing restrictions on the emergency laundry assistance program and expanding limited free printing for those in need of financial assistance from just CCSS to printers around campus, prioritizing assisting students who face financial stress using these services. Furthermore, I will work with fellow councilmembers to implement free menstrual products across dorm bathrooms, which I have noticed my peer Kiva Jenson (@kivaforcouncil) has also recommended. In coordination with my peer Tony Brouse (@tonybforusg), I also believe that re-evaluating gendered bathrooms to decrease the distance traveled to reach the bathroom in dorms is also a viable solution that I will work to implement.</p><p>Transparency. You deserve to know how your money is being used. I promise to push for a clearer online tuition breakdown and public receipts for Student Government Finance Committee purchases.</p><p>I consider each of you to be my friend. Friends support each other, challenge each other, and are honest with each other. I want to be completely honest with you at all times. All leaders have limits to their power, and I will only be able to act within the limits of what I am able to do through USG, in coordination with the University’s and USG’s founding documents and legislation. What I can promise you in full honesty is unrelenting commitment and unbothered determination. Whether it’s advocating to administration, creating petitions, or debating changing specific policies already in place, I promise to stay true to my mission founded in community, access, and transparency, with the main priority of always doing everything to support our community with the resources available to me.</p><p>I promise to hold myself to the same standard I’m asking of the University. That’s why I have outlined feasible markers to reflect my progress towards our goals as a class. A progress tracker and video outlining progress in my first 60 days. A public report every quarter will detail what has been accomplished recently. A plain account at the end of the term reflecting what got done, what didn’t, and why.</p><p>I don’t have all the answers, and I don’t want to pretend I do. My site has a form where you can engage with my campaign directly. Tell me what I’m missing. Tell me what I’m getting right. Tell me what I’m doing wrong. Tell me your ideas!</p><p>Polls open October 19th at 8am. I’d be more than grateful for your vote, and just as grateful for your ideas before then!</p><p>With love,<br>Your Friend Chazlance Moore</p><p>Moorecj@uchicago.edu | @moore4usg @chazlance</p>
+  <div class="wrap sgf-wrap">
+    <section class="sgf" aria-label="Student Government">
+      <div class="sgf-l">
+        <div><h2>Student Government</h2><p>Resolutions, initiatives tracked from filing to response, and reports from College Council, with a place to ask questions and get involved.</p></div>
+        <div><a class="btn solid lg" href="/usg/">Enter Student Government</a></div>
       </div>
-    </details>
+      <div class="sgf-r">
+        <a href="/usg/resolutions/"><h3>View resolutions</h3><p>Every resolution and letter, with votes and full text.</p></a>
+        <a href="/usg/about/#get-involved"><h3>Get involved</h3><p>Ways to take part and make a difference.</p></a>
+        <a href="/usg/ask/"><h3>Ask a question</h3><p>Send a question about a policy or an initiative.</p></a>
+        <a href="/usg/articles/"><h3>View articles</h3><p>Explainers on how policy gets made.</p></a>
+      </div>
+    </section>
   </div>
-</section>
 
-<footer>
-  <p>Built by Moore4USG Campaign. This campaign is not affiliated with or endorsed by the University of Chicago.</p>
-  <p>
-    <a href="mailto:moorecj@uchicago.edu">moorecj@uchicago.edu</a> &nbsp;|&nbsp;
-    <a href="https://www.instagram.com/moore4usg/" target="_blank" rel="noopener">@moore4usg on Instagram </a> &nbsp;|&nbsp; 
-    <a href="admin.html">Team login</a>
-    
-  </p>
-</footer>
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-h"><h2>Focus</h2><p>Three commitments connect everything on this site: how institutions make and keep their rules, how rights are protected in practice, and how the law works for the people who rely on it.</p></div>
+      <div class="focus" id="focusGrid">
+        <article class="fc">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><path class="d" style="--l:130" d="M8 48V22l14-8 14 8v26M4 48h36M14 28h4M14 36h4M26 28h4M26 36h4"/><circle class="d" style="--l:90" cx="38" cy="34" r="9"/><path class="d" style="--l:20" d="M45 41l7 7"/></svg>
+          <h3>Institutional Accountability</h3>
+          <p>How do institutions make rules, enforce them, and answer for the results? I study the process behind policy, from campus disciplinary systems to Chicago&rsquo;s misdemeanor courts, and push for transparency and follow-through.</p>
+          <ul><li><button type="button" data-proj="research">Sexual assault policy research</button></li><li><button type="button" data-proj="courts">Fair Courts in Chicago</button></li></ul>
+        </article>
+        <article class="fc">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle class="d" style="--l:160" cx="28" cy="28" r="22"/><ellipse class="d" style="--l:120" cx="28" cy="28" rx="9" ry="22"/><path class="d" style="--l:100" d="M6 28h44M9 17h38M9 39h38"/></svg>
+          <h3>Protecting Human Rights</h3>
+          <p>As a United Nations NGO Representative of AccessibilityAtlas, I document where the rights to work, to water and sanitation, and to assistive technology fall short for persons with disabilities, and what governments can do about it.</p>
+          <ul><li><button type="button" data-proj="angola">Report on Angola</button></li></ul>
+        </article>
+        <article class="fc">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><path class="d" style="--l:50" d="M28 8v40M18 48h20"/><path class="d" style="--l:70" d="M10 16h36M28 8v0"/><path class="d" style="--l:50" d="M10 16l-6 14h12zM46 16l-6 14h12z"/><path class="d" style="--l:60" d="M4 30a6 4 0 0 0 12 0M40 30a6 4 0 0 0 12 0"/></svg>
+          <h3>Upholding the Law</h3>
+          <p>Court watching, legal compliance, and procedural fairness. I work with Chicago Appleseed on how misdemeanor courts and Building Court serve the people who depend on them.</p>
+          <ul><li><button type="button" data-proj="courts">Fair Courts in Chicago</button></li><li><button type="button" data-proj="research">Legal compliance in policy</button></li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<script>
-  // "Join the team" form -> Formspree
-  const SIGNUP_ENDPOINT = "https://formspree.io/f/xaeqjnro";
+  <section class="sec deep" id="graph">
+    <div class="wrap">
+      <div class="sec-h"><h2>How the work connects</h2><p>An interactive map of the three focuses, the projects that serve them, and the laws, standards, and organizations behind each. Drag a node, hover to trace its connections, or select one for details.</p></div>
+      <div class="graph"><div class="gleg" id="gleg"></div><span class="ghint">drag &middot; hover &middot; select</span><canvas id="gc" role="img" aria-label="Interactive graph connecting the three focuses to projects, laws, and organizations. The same information is in the Focus and Projects sections."></canvas><div class="ginfo" id="ginfo" aria-live="polite"></div></div>
+    </div>
+  </section>
 
-  document.getElementById('signup-form').addEventListener('submit', async function (e) {
-    e.preventDefault();
-    const form = this;
-    const btn = form.querySelector('button[type="submit"]');
-    const err = document.getElementById('signup-error');
-    err.style.display = 'none';
-    btn.disabled = true;
-    try {
-      const res = await fetch(SIGNUP_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Accept': 'application/json' },
-        body: new FormData(form)
-      });
-      if (!res.ok) throw new Error('Bad response');
-      form.style.display = 'none';
-      document.getElementById('thanks').style.display = 'block';
-    } catch (x) {
-      err.style.display = 'block';
-      btn.disabled = false;
-    }
-  });
-</script>
+  <section class="sec alt" id="projects">
+    <div class="wrap">
+      <div class="sec-h"><h2>Projects</h2><p>Three bodies of work: a human rights report to the United Nations, an independent research project on campus policy, and court reform work in Chicago.</p></div>
+      <div class="ptabs" id="ptabs" role="tablist" aria-label="Projects">
+        <button type="button" role="tab" data-p="angola" aria-selected="true">Human rights report<small>United Nations, Angola</small></button>
+        <button type="button" role="tab" data-p="research" aria-selected="false">Independent research<small>Campus sexual assault policy</small></button>
+        <button type="button" role="tab" data-p="courts" aria-selected="false">Fair Courts in Chicago<small>Chicago Appleseed</small></button>
+        <i class="ind" id="pind"></i>
+      </div>
+
+      <!-- Angola -->
+      <div class="pp show" data-pp="angola">
+        <div class="pgrid">
+          <div>
+            <h3>Report on the Rights to Work, WASH, and Assistive Aids of Persons with Disabilities in Angola</h3>
+            <div class="pmeta"><span class="tag">United Nations NGO Representative</span><span class="tag">AccessibilityAtlas</span><span class="tag">81st CESCR session</span></div>
+            <p class="sum">An independent report submitted to the UN Committee on Economic, Social and Cultural Rights ahead of its review of Angola. It examines three connected gaps between Angola&rsquo;s programs and the lives of persons with disabilities, and ends with questions the Committee can ask and recommendations it can make.</p>
+            <div class="issues">
+              <div class="issue"><b>I</b><div><h4>Quota enforcement and the informal economy</h4><p>Angola reserves 4 percent of public-sector and 2 percent of private-sector jobs for workers with disabilities, but compliance is low and about 80 percent of employment is informal.</p></div></div>
+              <div class="issue"><b>II</b><div><h4>Disability inclusion in emergency response and sanitation</h4><p>A national cholera outbreak exposed gaps in water, sanitation, and hygiene services, with almost no disability-disaggregated data.</p></div></div>
+              <div class="issue"><b>III</b><div><h4>Rehabilitation and assistive products</h4><p>No national picture compares the need for wheelchairs, prostheses, hearing aids, and glasses against what the state provides.</p></div></div>
+            </div>
+            <div class="btns"><a class="btn solid" href="/reading-room/#angola">Read the report</a><a class="btn" href="/reading-room/AccessibilityAtlas-Report-on-Angola.pdf" download>Download PDF</a></div>
+          </div>
+          <aside class="card">
+            <img class="alogo" src="/images/accessibilityatlas-logo.jpg" alt="AccessibilityAtlas logo">
+            <dl class="factlist">
+              <div><dt>Submitted to</dt><dd>UN Committee on Economic, Social and Cultural Rights</dd></div>
+              <div><dt>Session</dt><dd>81st session, 8 to 24 February 2027</dd></div>
+              <div><dt>Submitted by</dt><dd>AccessibilityAtlas, an organization of young persons advancing disability rights worldwide</dd></div>
+              <div><dt>Author</dt><dd>Chazlance Moore</dd></div>
+              <div><dt>Rights engaged</dt><dd>ICESCR Articles 6, 11, and 12</dd></div>
+              <div><dt>Length</dt><dd>9 pages</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Research -->
+      <div class="pp" data-pp="research">
+        <div class="pgrid">
+          <div>
+            <h3>Can We Protect Jane Doe? The process and effectiveness of reforming sexual assault policy at the University of Chicago</h3>
+            <div class="pmeta"><span class="tag">Independent research</span><span class="tag">Prospectus, Autumn 2026</span></div>
+            <p class="sum">An analysis of how effective sexual assault policy is made on a college campus: who writes it, what role student government and the student body play, and whether the policy works. The project draws on disciplinary records, student government proceedings, national comparisons, and a first-hand view from inside College Council.</p>
+            <p class="sum" style="margin-bottom:8px"><b>The question, in three parts</b></p>
+            <ol class="qlist">
+              <li>What does the process of developing sexual assault policy look like on campus?</li>
+              <li>What role do Undergraduate Student Government and the student body play in enforcing and maintaining it?</li>
+              <li>How effective is that policy in building a safe and inclusive campus?</li>
+            </ol>
+            <div class="btns"><a class="btn solid" href="/reading-room/#research">Read the overview and abstract</a></div>
+            <p class="note">This project discusses sexual violence. If you or someone you know needs support, the RAINN National Sexual Assault Hotline is available at 1-800-656-4673.</p>
+          </div>
+          <aside class="card">
+            <dl class="factlist">
+              <div><dt>Stage</dt><dd>Prospectus complete; interviews and polling planned</dd></div>
+              <div><dt>Field work</dt><dd>Participation as a College Council voting member, archival records, and planned interviews</dd></div>
+              <div><dt>Lenses</dt><dd>Public policy, gender studies, ethics, history</dd></div>
+              <div><dt>Compared with</dt><dd>The Cornell case, nationally</dd></div>
+            </dl>
+            <div class="chiprow" style="margin-top:16px"><span>Title IX</span><span>Clery Act</span><span>FERPA</span><span>Illinois law</span><span>Procedural fairness</span></div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Courts -->
+      <div class="pp" data-pp="courts">
+        <div class="fcwrap">
+          <div>
+            <h3>Fair Courts in Chicago</h3>
+            <div class="pmeta"><span class="tag">Chicago Appleseed</span><span class="tag">Two projects</span></div>
+            <p class="fcintro">I work with Chicago Appleseed on two court reform projects: one reimagining the misdemeanor courts, and one improving how Building Court works for tenants. Both begin with listening, through interviews and court watching, and end in concrete proposals.</p>
+          </div>
+          <div class="gantt" id="gantt" aria-label="Project timeline, November 2026 to June 2027">
+            <h4>Timeline, November 2026 to June 2027</h4>
+            <div class="gcols"><span></span><span>Nov</span><span>Dec</span><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+            <div class="gbody"><div class="gover"><i class="gtoday" id="gtoday" style="display:none"></i></div>
+            <div class="grow"><span>Building Court Project</span><div class="gtrack"><div class="gbar" style="left:0;width:100%;--dl:.1s">Observation, interviews, recommendations</div></div></div>
+            <div class="grow"><span>Misdemeanor Courts Project</span><div class="gtrack"><div class="gbar" style="left:25%;width:37.5%;--dl:.35s">Interviews, Jan to Mar</div><div class="gbar soft" style="left:62.5%;width:37.5%;--dl:.7s">Phase complete</div></div></div>
+            </div>
+          </div>
+          <div class="fcgrid">
+            <article class="fcc">
+              <h4>Misdemeanor Courts Project</h4>
+              <p class="chair">Co-chaired by Natalie Howse and Alecia Richards</p>
+              <p class="goal"><b>Goal:</b> Reimagine the misdemeanor courts by developing proposals for pre-charge deflection programs, so that members of the community receive the mentoring, conflict resolution services, and treatment programs they need rather than a criminal justice record. The aim is alternatives to the misdemeanor court system, including community-based conflict resolution hubs.</p>
+              <h5>How the work proceeds</h5>
+              <ul><li>Interviews define the landscape.</li><li>Specific proposals follow, around community courts and around mentorship and conflict resolution programs outside the courts.</li><li>Collaboration partners are sought along the way, and a public program will bring stakeholders together to discuss the current situation and possible reforms.</li></ul>
+              <h5>Interview subjects</h5>
+              <div class="chiprow"><span>Assistant Public Defenders</span><span>Community representatives</span><span>Police representatives</span><span>Prosecutors</span></div>
+              <h5>Timing</h5>
+              <p>Interviews from January 2027 to March 2027. This phase is to be completed by June 2027.</p>
+            </article>
+            <article class="fcc">
+              <h4>Building Court Project</h4>
+              <p class="chair">Chaired by Reina Serrano and Imani Wade, with the Law Center for Better Housing and the Uptown People&rsquo;s Law Center</p>
+              <p class="goal"><b>Goal:</b> Observe Building Court and interview housing advocacy organization representatives to develop recommendations for improving the Building Court process. Committee members court-watch and write reflection memos on what they observe.</p>
+              <h5>What the committee is exploring</h5>
+              <ul><li>A system to tell tenants when their buildings are being considered in Building Court, and how they can intervene.</li><li>A document explaining to tenants and the public how Building Court operates.</li></ul>
+              <h5>Current needs</h5>
+              <ul class="checks"><li>Develop a proposed system to communicate with tenants about when their buildings are being considered in Building Court</li><li>Court watching</li><li>Develop a document explaining to the public how Building Court works</li><li>Interview Chicago Department of Law lawyers</li><li>Interview housing advocates</li></ul>
+              <h5>Timing</h5>
+              <p>This phase runs from November 2026 to June 2027.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sgband" id="sg-band">
+    <div class="wrap">
+      <div>
+        <h2>Student Government</h2>
+        <p>College Council work in the open: every resolution with its vote and text, initiatives tracked from filing to response, quarterly and annual reports, and a direct line to ask a question.</p>
+        <a class="btn rose lg" href="/usg/">Enter Student Government</a>
+      </div>
+      <ul>
+        <li><a href="/usg/resolutions/">Policy<span>Resolutions and articles</span></a></li>
+        <li><a href="/usg/tracker/">Tracker<span>Initiatives, stage by stage</span></a></li>
+        <li><a href="/usg/reports/">Reports<span>Quarterly and annual</span></a></li>
+        <li><a href="/usg/ask/">Ask<span>Questions answered</span></a></li>
+        <li><a href="/usg/about/">About<span>The office and how to get involved</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="reading">
+    <div class="wrap">
+      <div class="sec-h"><h2>Reading room</h2><p>A dedicated place to read the work itself: the full report to the United Nations, and the overview and abstract of the research project, each with a quick &ldquo;at a glance&rdquo; guide.</p></div>
+      <div class="rtease">
+        <a class="rt" href="/reading-room/#angola"><div class="th" id="thAngola"></div><div><h3>Report on Angola</h3><p>The full 9-page report to the UN Committee on Economic, Social and Cultural Rights, with key figures and page links.</p><span class="go">Open the report</span></div></a>
+        <a class="rt" href="/reading-room/#research"><div class="th txt">Can We Protect Jane Doe?</div><div><h3>Sexual assault policy research</h3><p>The abstract, the research question, the method, and the case study at the center of the project.</p><span class="go">Open the overview</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About</h2>
+        <p>I study Political Science and Economics at the University of Chicago. My work sits where institutions, rights, and law meet: how rules get written, whether they are followed, and who is protected when they are not.</p>
+        <div class="edu"><b>University of Chicago</b>Political Science and Economics, Class of 2030</div>
+        <div class="contact"><p style="margin-bottom:8px"><b>Contact</b></p><a class="btn sm" href="mailto:moorecj@uchicago.edu">moorecj@uchicago.edu</a> <a class="btn sm" href="https://www.instagram.com/moore4usg/" target="_blank" rel="noopener">Instagram</a></div>
+      </div>
+      <div class="roles">
+        <div class="role"><div><h3>United Nations NGO Representative</h3><p>AccessibilityAtlas, a non-profit organization of young persons advancing disability rights throughout the world. Author of the report on Angola for the 81st session of the CESCR.</p></div><span class="tag">Human rights</span></div>
+        <div class="role"><div><h3>College Council, Undergraduate Student Government</h3><p>A voting member of the legislative body of the University of Chicago&rsquo;s Undergraduate Student Government (Class of 2030), and a member of the Student Government Finance Committee (SGFC) and the Health and Wellness Committee (HAWC).</p></div><span class="tag">Governance</span></div>
+        <div class="role"><div><h3>Chicago Appleseed</h3><p>Working on the Misdemeanor Courts Project and the Building Court Project.</p></div><span class="tag">Courts</span></div>
+        <div class="role"><div><h3>Independent researcher</h3><p>An analysis of how sexual assault policy is created and enforced on campus.</p></div><span class="tag">Research</span></div>
+      </div>
+    </div>
+  </section>
+  </main>
+<a class="sg-float" id="sgFloat" href="/usg/">Student Government</a>
+<footer id="sitefoot"></footer>
+<script type="module" src="/js/site.js"></script>
+<script type="module" src="/js/home.js"></script>
 </body>
 </html>
